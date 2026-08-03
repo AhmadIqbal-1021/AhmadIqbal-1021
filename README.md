@@ -1,42 +1,162 @@
-# Muhammad Ahmad Iqbal
+# 👋 Muhammad Ahmad Iqbal
 
-**Jr. Front-End Engineer · Full-Stack Projects · Lahore, Pakistan**
+### 🚀 AI Full Stack Developer Intern @ Nexustack | Software Engineering Student | Full-Stack Developer
 
-I build pixel-perfect interfaces and real-world full-stack projects. Currently studying Software Engineering at COMSATS (CGPA 3.35) while shipping production code. I've built Chrome Extensions, SEO tools in PHP, and AI-integrated web apps using the Gemini API.
-
----
-
-## Tech stack
-
-`JavaScript` `React` `Node.js` `PHP` `HTML/CSS` `MySQL` `MongoDB` `REST APIs` `Git`
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Full%20Stack%20Development-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Interest-Artificial%20Intelligence-purple?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Location-Lahore%2C%20Pakistan-green?style=for-the-badge" />
+</p>
 
 ---
 
-## Featured projects
+## 👨‍💻 About Me
 
-**[Chrome Extension — Scraper & Bookmark Manager](your-repo-link)**
-AI summarization via Gemini API · CSV/HTML export · adopted by 15+ peers
-`JavaScript` `Chrome API` `Gemini API`
+I'm a **Software Engineering student at COMSATS University Islamabad (Lahore Campus)** and currently working as an **AI Full Stack Developer Intern at Nexustack**.
 
-**[Amazon Product Scraper](your-repo-link)**
-Automated product data extraction with rate-limiting and CSV export
-`Node.js` `Web Scraping`
+I build modern, scalable web applications with a focus on **full-stack development, AI integration, and developer-focused tools**. I enjoy turning ideas into real-world products using modern technologies and clean architecture.
 
-**[Assets Management System](your-repo-link)**
-Backend REST API with full CRUD, normalized DB schema, and data validation
-`Node.js` `Express.js` `MySQL`
+Currently exploring **AI-powered applications, system design, backend architecture, and scalable SaaS products**.
 
 ---
 
-## Currently
+## 🛠️ Tech Stack
 
-- Jr. Front-End Engineer @ Breakout Internet Marketing (2025–2026)
-- B.S. Software Engineering · COMSATS Lahore · Expected 2028
-- Deepening: DSA, TypeScript, system design
+### Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,tailwind,html,css" />
+</p>
+
+### Backend & Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,mysql" />
+</p>
+
+### Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,vercel,vscode" />
+</p>
+
+### AI & Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=python" />
+</p>
+
+* Generative AI
+* AI API Integration
+* Prompt Engineering
+* REST API Development
+* Full-Stack Application Development
 
 ---
 
-## Connect
+# 🚀 Featured Projects
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmad_Iqbal-0A66C2?style=flat&logo=linkedin)](your-linkedin-url)
-[![Email](https://img.shields.io/badge/Email-ahmadiqbal1021412@gmail.com-EA4335?style=flat&logo=gmail)](mailto:ahmadiqbal1021412@gmail.com)
+## 🔹 CodeDock — Developer Tools Platform
+
+**SEO-first developer utility platform built with a scalable architecture.**
+
+Features:
+
+* Multiple developer tools
+* Registry-driven architecture
+* Reusable components
+* Modern Next.js application structure
+* SEO optimization
+
+**Tech:**
+`Next.js` `TypeScript` `Tailwind CSS` `shadcn/ui`
+
+🔗 [Repository Link](your-repo-link)
+
+---
+
+## 🔹 CareerAI — AI Career Companion
+
+An AI-powered SaaS platform helping users improve their career journey.
+
+Features:
+
+* AI Resume Analyzer
+* Cover Letter Generator
+* Job Matching
+* Interview Preparation
+
+**Tech:**
+`React` `Node.js` `Express.js` `PostgreSQL` `JWT` `Gemini API`
+
+🔗 [Repository Link](your-repo-link)
+
+---
+
+## 🔹 AI Chrome Extension — Scraper & Bookmark Manager
+
+A browser extension combining productivity tools with AI capabilities.
+
+Features:
+
+* Web scraping
+* Bookmark management
+* Data export
+* AI-powered summaries
+
+**Tech:**
+`JavaScript` `Chrome APIs` `Gemini API`
+
+🔗 [Repository Link](your-repo-link)
+
+---
+
+# 📚 Currently Learning
+
+* Advanced TypeScript
+* System Design
+* AI Agents & Automation
+* Machine Learning Fundamentals
+* Scalable Backend Architecture
+
+---
+
+# 💼 Experience
+
+### AI Full Stack Developer Intern — Nexustack
+
+📅 August 2026 - Present
+
+* Building full-stack applications using modern web technologies.
+* Working with AI-powered development workflows.
+* Collaborating with teams using professional software practices.
+
+---
+
+# 📊 GitHub Stats
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=AhmadIqbal-1021&show_icons=true&theme=tokyonight" />
+</p>
+
+<p align="center">
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=AhmadIqbal-1021&theme=tokyonight" />
+</p>
+
+---
+
+# 🤝 Connect With Me
+
+<p>
+<a href="your-linkedin-url">
+<img src="https://img.shields.io/badge/LinkedIn-Ahmad%20Iqbal-blue?style=for-the-badge&logo=linkedin" />
+</a>
+
+<a href="mailto:ahmadiqbal1021412@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
+</a>
+</p>
+
+---
+
+⭐ Always building, learning, and exploring the future of **AI + Software Development**.
