@@ -1,11 +1,27 @@
-# 👋 Muhammad Ahmad Iqbal
+<h1 align="center">
+  Muhammad Ahmad Iqbal
+</h1>
 
-### 🚀 AI Full Stack Developer Intern @ Nexustack | Software Engineering Student | Full-Stack Developer
+<h3 align="center">
+  AI Full Stack Developer Intern @ Nexustack
+</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Full%20Stack%20Development-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Interest-Artificial%20Intelligence-purple?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Location-Lahore%2C%20Pakistan-green?style=for-the-badge" />
+  Software Engineering Student | Full-Stack Developer | AI Enthusiast
+</p>
+
+<p align="center">
+  Building scalable web applications, AI-powered products, and developer tools.
+</p>
+
+<p align="center">
+  <a href="your-linkedin-url">
+    LinkedIn
+  </a>
+  •
+  <a href="mailto:ahmadiqbal1021412@gmail.com">
+    Email
+  </a>
 </p>
 
 ---
@@ -14,133 +30,147 @@
 
 I'm a **Software Engineering student at COMSATS University Islamabad (Lahore Campus)** and currently working as an **AI Full Stack Developer Intern at Nexustack**.
 
-I build modern, scalable web applications with a focus on **full-stack development, AI integration, and developer-focused tools**. I enjoy turning ideas into real-world products using modern technologies and clean architecture.
+I specialize in building modern full-stack applications using **React, Next.js, Node.js, TypeScript, and AI technologies**.
 
-Currently exploring **AI-powered applications, system design, backend architecture, and scalable SaaS products**.
+My interests include:
+- AI-powered applications
+- Full-stack SaaS products
+- Developer tools
+- Backend architecture
+- System design
+
+I enjoy transforming ideas into real-world products with clean, scalable, and maintainable solutions.
 
 ---
 
-## 🛠️ Tech Stack
+# 🛠 Tech Stack
 
-### Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,tailwind,html,css" />
-</p>
-
-### Backend & Database
+## Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mongodb,mysql" />
+<img src="https://skillicons.dev/icons?i=javascript,typescript,java,python" height="45"/>
 </p>
 
-### Tools & Platforms
+## Frontend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,docker,vercel,vscode" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css" height="45"/>
 </p>
 
-### AI & Development
+## Backend Development
 
 <p>
-<img src="https://skillicons.dev/icons?i=python" />
+<img src="https://skillicons.dev/icons?i=nodejs,express" height="45"/>
 </p>
 
-* Generative AI
-* AI API Integration
-* Prompt Engineering
-* REST API Development
-* Full-Stack Application Development
+## Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql" height="45"/>
+</p>
+
+## Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,docker,vercel,vscode" height="45"/>
+</p>
+
+## AI & APIs
+
+- Generative AI
+- Gemini API Integration
+- AI Application Development
+- Prompt Engineering
+- REST API Development
 
 ---
 
 # 🚀 Featured Projects
 
-## 🔹 CodeDock — Developer Tools Platform
+## 🔹 CodeDock
 
-**SEO-first developer utility platform built with a scalable architecture.**
+Developer tools platform designed with a scalable, SEO-first architecture.
 
-Features:
+### Features
+- Multiple developer utilities
+- Registry-driven architecture
+- Reusable component system
+- Modern Next.js application structure
+- Responsive UI
 
-* Multiple developer tools
-* Registry-driven architecture
-* Reusable components
-* Modern Next.js application structure
-* SEO optimization
+### Tech Stack
 
-**Tech:**
 `Next.js` `TypeScript` `Tailwind CSS` `shadcn/ui`
 
-🔗 [Repository Link](your-repo-link)
+🔗 [Repository](https://github.com/AhmadIqbal-1021/codedock)
 
 ---
 
-## 🔹 CareerAI — AI Career Companion
+## 🔹 CareerAI
 
-An AI-powered SaaS platform helping users improve their career journey.
+AI-powered career assistant helping users improve their professional journey.
 
-Features:
+### Features
+- AI Resume Analyzer
+- Cover Letter Generator
+- Job Matching
+- Interview Preparation
 
-* AI Resume Analyzer
-* Cover Letter Generator
-* Job Matching
-* Interview Preparation
+### Tech Stack
 
-**Tech:**
 `React` `Node.js` `Express.js` `PostgreSQL` `JWT` `Gemini API`
 
-🔗 [Repository Link](your-repo-link)
+🔗 [Repository](https://github.com/AhmadIqbal-1021/ai-career-companion)
 
 ---
 
-## 🔹 AI Chrome Extension — Scraper & Bookmark Manager
+## 🔹 AI Chrome Extension
 
-A browser extension combining productivity tools with AI capabilities.
+Productivity-focused browser extension combining automation and AI features.
 
-Features:
+### Features
+- Web scraping
+- Bookmark management
+- Data export
+- AI summarization
 
-* Web scraping
-* Bookmark management
-* Data export
-* AI-powered summaries
+### Tech Stack
 
-**Tech:**
 `JavaScript` `Chrome APIs` `Gemini API`
 
-🔗 [Repository Link](your-repo-link)
-
----
-
-# 📚 Currently Learning
-
-* Advanced TypeScript
-* System Design
-* AI Agents & Automation
-* Machine Learning Fundamentals
-* Scalable Backend Architecture
+🔗 [Repository](https://github.com/AhmadIqbal-1021/chrome-scraper-bookmark-manager)
 
 ---
 
 # 💼 Experience
 
-### AI Full Stack Developer Intern — Nexustack
+## AI Full Stack Developer Intern — Nexustack
 
-📅 August 2026 - Present
+**August 2026 - Present**
 
-* Building full-stack applications using modern web technologies.
-* Working with AI-powered development workflows.
-* Collaborating with teams using professional software practices.
+- Developing full-stack applications using modern web technologies.
+- Working with AI-powered development workflows.
+- Collaborating using professional engineering practices.
+- Building scalable and maintainable software solutions.
 
 ---
 
-# 📊 GitHub Stats
+# 📚 Currently Learning
+
+- Advanced TypeScript
+- System Design
+- AI Agents
+- Machine Learning Fundamentals
+- Scalable Backend Architecture
+
+---
+
+# 📊 GitHub Overview
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=AhmadIqbal-1021&show_icons=true&theme=tokyonight" />
-</p>
 
-<p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=AhmadIqbal-1021&theme=tokyonight" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmadIqbal-1021&layout=compact&hide_border=true&theme=transparent"/>
+
 </p>
 
 ---
@@ -148,15 +178,19 @@ Features:
 # 🤝 Connect With Me
 
 <p>
-<a href="your-linkedin-url">
-<img src="https://img.shields.io/badge/LinkedIn-Ahmad%20Iqbal-blue?style=for-the-badge&logo=linkedin" />
+
+<a href="https://www.linkedin.com/in/ahmad-iqbal1021">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin"/>
 </a>
 
 <a href="mailto:ahmadiqbal1021412@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail" />
+<img src="https://img.shields.io/badge/Gmail-Contact-red?style=flat&logo=gmail"/>
 </a>
+
 </p>
 
 ---
 
-⭐ Always building, learning, and exploring the future of **AI + Software Development**.
+<p align="center">
+  Building, learning, and exploring the future of AI + Software Development.
+</p>
